@@ -17,6 +17,10 @@ gcc -Wall -Werror -Wextra -pedantic -std=gnu89
 - 1-insertion_sort_list.c, a function that sorts a doubly linked list of integers in ascending order using the Insertion sort algorithm.
 - 1-O, the best, average and worst-case time complexities of Insertion sort.
 
+- 2-selection_sort.c, a function that sorts an array of integers in ascending order using the Selection sort algorithm.
+- 2-O, the best, average and worst-case time complexities of Selection sort.
+
+
 ## Authors
 
 - Adam Davies

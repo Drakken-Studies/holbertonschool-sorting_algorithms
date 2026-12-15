@@ -28,4 +28,7 @@ void bubble_sort(int *array, size_t size);
 /* Sorts a doubly linked list using Insertion sort */
 void insertion_sort_list(listint_t **list);
 
+/* Sorts an array of integers using Selection sort */
+void selection_sort(int *array, size_t size);
+
 #endif
