@@ -14,6 +14,9 @@ gcc -Wall -Werror -Wextra -pedantic -std=gnu89
 - 0-bubble_sort.c, a function that sorts an array of integers in ascending order using the Bubble sort algorithm.
 - 0-O, the best, average and worst-case time complexities of Bubble sort.
 
+- 1-insertion_sort_list.c, a function that sorts a doubly linked list of integers in ascending order using the Insertion sort algorithm.
+- 1-O, the best, average and worst-case time complexities of Insertion sort.
+
 ## Authors
 
 - Adam Davies

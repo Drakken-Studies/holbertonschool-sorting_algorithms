@@ -22,7 +22,10 @@ typedef struct listint_s
 void print_array(const int *array, size_t size);
 void print_list(const listint_t *list);
 
-/* Sorting algorithms */
+/* Sorts an array of integers using Bubble sort */
 void bubble_sort(int *array, size_t size);
+
+/* Sorts a doubly linked list using Insertion sort */
+void insertion_sort_list(listint_t **list);
 
 #endif
