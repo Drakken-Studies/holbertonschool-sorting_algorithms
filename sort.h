@@ -31,4 +31,13 @@ void insertion_sort_list(listint_t **list);
 /* Sorts an array of integers using Selection sort */
 void selection_sort(int *array, size_t size);
 
+/* Sorts an array of integers using Quick sort */
+void quick_sort(int *array, size_t size);
+
+/* Partitions an array using the Lomuto partition scheme */
+int lomuto_partition(int *array, size_t size, int low, int high);
+
+/* Recursively sorts partitions of an array */
+void quick_sort_recursive(int *array, size_t size, int low, int high);
+
 #endif
